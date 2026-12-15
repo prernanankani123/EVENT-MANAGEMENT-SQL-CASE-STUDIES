@@ -1,1 +1,1 @@
-Event Budget and Profitability Analysis files.
+This case study focuses on analysing event budgets, expenses, revenue, and profitability using MySQL. It aims to maintain financial records of different events and evaluate their financial performance.
