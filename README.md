@@ -1,7 +1,5 @@
 # EVENT MANAGEMENT – SQL CASE STUDIES
 
-**A Database Management and Business Analysis Project Using MySQL**
-
 ## PROJECT OVERVIEW
 This project focuses on applying SQL concepts to real-world business scenarios within the Event Management domain. It consists of two case studies designed to demonstrate relational database design, data management, and business analysis using MySQL.
 The project covers two important areas of event operations: financial management and speaker and session coordination. Through structured databases and practical SQL queries, the case studies demonstrate how event-related data can be stored, managed, retrieved, and analysed to support better operational and business decisions.
